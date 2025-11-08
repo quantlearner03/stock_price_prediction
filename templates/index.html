@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stock Predictor</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Stock Input</h2>
+      <label>Ticker</label>
+      <input id="ticker" value="AAPL" />
+      <label>Start Date</label>
+      <input id="start" type="date" value="2020-01-01" />
+      <label>End Date</label>
+      <input id="end" type="date" value="2024-12-31" />
+      <label>Sequence Length</label>
+      <input id="seq_len" type="number" value="60" />
+      <button id="trainBtn">Train & Predict</button>
+    </aside>
+
+    <main class="main">
+      <header>
+        <h1>Stock Prediction Dashboard</h1>
+      </header>
+
+      <section class="cards" id="metricsCards">
+        <!-- Metric cards will be dynamically inserted here -->
+      </section>
+
+      <section class="prediction-display">
+        <h2>Next Day Predictions</h2>
+        <div id="nextPreds" class="prediction-cards"></div>
+      </section>
+
+      <section class="charts">
+        <div class="chart">
+          <h3>Candlestick Chart</h3>
+          <div id="candle"></div>
+        </div>
+        <div class="chart">
+          <h3>Predicted vs True Prices</h3>
+          <div id="preds"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Ignore Python virtual environments
+venv/
+.env/
+
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore IDE configs (optional)
+.vscode/
+.idea/

@@ -1,0 +1,172 @@
+/* Dark Themed UI */
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  margin: 0;
+  background: #0b1e39;
+  color: #e6e9ef;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 280px;
+  background: #102a4c;
+  padding: 20px;
+  border-right: 1px solid #243b5a;
+}
+
+.sidebar h2 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar label {
+  color: #c5d0e6;
+  margin-top: 10px;
+  display: block;
+  font-size: 0.9rem;
+}
+
+.sidebar input, .sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 6px;
+}
+
+.sidebar input {
+  background: #1b365a;
+  color: #fff;
+}
+
+.sidebar button {
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.sidebar button:hover {
+  background: #2563eb;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+header h1 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.card {
+  background: #102a4c;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  min-width: 200px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.metric-title {
+  font-size: 14px;
+  color: #aabbd3;
+}
+
+.metric-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+.prediction-display {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.prediction-display h2 {
+  color: #ffffff;
+}
+
+.prediction-cards {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.prediction-cards .card {
+  background: #1b365a;
+  color: #e6e9ef;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.charts {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.chart {
+  background: #102a4c;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+  width: 95%;
+  margin: 0 auto;
+}
+
+.chart h3 {
+  color: #e6e9ef;
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+@media (min_width: 1400px) {
+    .chart {
+        width: 85%;
+    }
+}
+
+.metric-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.metric-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #c5d0e6;
+}
+
+.metric-small {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #aabbd3;
+}

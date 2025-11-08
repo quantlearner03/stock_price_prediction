@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+jinja2
+yfinance
+pandas
+numpy
+scikit-learn
+xgboost
+tensorflow>=2.10.0
+matplotlib
+plotly
+python-multipart
+pydantic
+requests
+statsmodels
